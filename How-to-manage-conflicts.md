@@ -1,11 +1,16 @@
 # How to manage Conflicts
 
 All the conflicts are handled by the server side.
+You will have to edit your sync service server Handler file.
+
+You should have a **DefaultScopeSyncService.svc** handler and its code file **DefaultScopeSyncService.svc.cs** file.
+
+We will add some code to the **.svc.cs** file
 
 ## Interceptors
 
-Conflicts résolutions are available with interceptors.
-Interceptors are methods decorated with custom attribute
+Conflicts resolutions are managed with interceptors.
+Interceptors are methods decorated with customs attributes
 
 Here is the customs attributes you can use :
 
@@ -16,8 +21,12 @@ Here is the customs attributes you can use :
 [SyncConflictInterceptor("DefaultScope")]
 ```
 
-Each Interceptor method as its own signature. Here is one interceptor sample:
+Each Interceptor method as its own signature. 
+
+Here is one interceptor sample:
+
 This method is invoked on an upload request before applying changes to the store. 
+
 This can be used to perform validations on the incoming entities and reject certain entities or abort the request.
 
 ```
@@ -34,6 +43,7 @@ This can be used to perform validations on the incoming entities and reject cert
 To handle conflicts, the interceptor required is **SyncConflictInterceptor** :
 
 The method used must containes two parameters : a **SyncConflictContext** object and an **IOfflineEntity** merge entity.
+
 The SyncConflicContext will contains the server side Entity and the client side Entity :
 
 ```
@@ -51,6 +61,7 @@ In a nutshell, you have 3 solutions to resolve your conflicts :
 3. Decide that the server Entity and the client Entity should be merged
 
 The mergedEntity is used as the winner of the conflict when this method returns SyncConflictResolution.Merge as the resolution.
+
 For other resolutions such as **SyncConflictResolution.ClientWins** and **SyncConflictResolution.ServerWins** the mergedEntity should be set to null.
 
 Here is a sample to resolve a conflict on a particular Entity (ServiceTicket for instance) :
