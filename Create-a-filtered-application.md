@@ -2,7 +2,7 @@
 
 In this sample, we will modify the application we made in the [last tutorial](https://github.com/Mimetis/SyncWinRT/wiki/Create-a-simple-application), to be able to filter the rows from the server. The idea is to synchronize ONLY the service tickets for one particular Customer Id.
 
-The source code is available here
+The source code is available here : [Frabikam Filtered Sample](http://www.dotmim.com/sitefiles/Fabrikam Sample Filtered.zip)
 
 
 ## The Server Side
