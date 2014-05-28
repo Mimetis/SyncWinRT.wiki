@@ -2,7 +2,7 @@
 
 In this sample, we will create a first application with all the required features to be able to synchronize your device with an on premise database.
 
-The source code is available here :
+The source code is available here : [Frabikam Sample](http://www.dotmim.com/sitefiles/Fabrikam Sample.zip)
 
 First of all, we need to implement the full Synchronization mechanism. You need to follow the steps from the first and second chapter of the documentation :
 * [Download and install Sync Framework and Sync Toolkit for WinRT](https://github.com/Mimetis/SyncWinRT/wiki/Install)
