@@ -65,6 +65,19 @@ You can now add the reference to the toolkit with Nuget :
 * SQLitePCL.pretty - A wrapper to access SQLite from a C# application 
 * Microsoft Visual C++ Runtime Package : Required by SQLite 
 
+**NOTE** [SQLitePCL.pretty](https://github.com/bordoley/SQLitePCL.pretty) is based on [SQLitePCL.raw](https://github.com/ericsink/SQLitePCL.raw), the defacto standard low level C# wrapper for SQLite.
+This library is very flexible when it comes to choosing which version of SQLite you actually want to use.
+You specify that by installing an additional nuget package.
+In most of th cases, you will be best advised to go with SQLitePCLRaw.bundle_e_sqlite3.
+
+Run:
+`Nuget-Install SQLitePCLRaw.bundle_e_sqlite3 -version 1.1.2`
+
+Then somewhere at application startup, you need to call the following static method, to wire up that bundle (e.g. in App.xaml.cs):
+`SQLitePCL.Batteries_V2.Init();`
+
+For more information, please refer to the [official SQLitePCLRaw documentation](https://github.com/ericsink/SQLitePCL.raw)
+
 # Windows Phone 8
 
 As we have seen previously, you have to install SQLite for Windows Phone with Extensions and Updates
