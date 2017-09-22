@@ -23,7 +23,7 @@ The solution is to install :
 * the x64 version (http://www.microsoft.com/en-us/download/details.aspx?id=23217) 
 * the redistributables of the x86 version (http://www.microsoft.com/en-us/download/details.aspx?id=19502: Install the 3 msi) 
 
-Once everything installed, you can get the toolkit from Nuget :  https://www.nuget.org/packages/SyncClient.SQLite/
+Once everything installed, you can get the toolkit from Nuget :  https://www.nuget.org/packages/SyncClient.SQLite.Service/
 ![nuget](http://download-codeplex.sec.s-msft.com/Download?ProjectName=syncwinrt&DownloadId=724760)
 
 During the preparation of your web server solution, you will have thoses assemblies :
