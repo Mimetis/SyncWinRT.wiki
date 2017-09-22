@@ -25,6 +25,7 @@ The solution is to install :
 
 Once everything installed, you can get the toolkit from Nuget :  https://www.nuget.org/packages/SyncClient.SQLite.Service/
 ![nuget](http://download-codeplex.sec.s-msft.com/Download?ProjectName=syncwinrt&DownloadId=724760)
+`Install-Package SyncClient.SQLite.Service`
 
 During the preparation of your web server solution, you will have thoses assemblies :
 
@@ -71,7 +72,7 @@ You specify that by installing an additional nuget package.
 In most of th cases, you will be best advised to go with SQLitePCLRaw.bundle_e_sqlite3.
 
 Run:
-`Nuget-Install SQLitePCLRaw.bundle_e_sqlite3 -version 1.1.2`
+`Install-Package SQLitePCLRaw.bundle_e_sqlite3 -version 1.1.2`
 
 Then somewhere at application startup, you need to call the following static method, to wire up that bundle (e.g. in App.xaml.cs):
 `SQLitePCL.Batteries_V2.Init();`
