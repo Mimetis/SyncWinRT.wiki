@@ -62,7 +62,7 @@ You can now add the reference to the toolkit with Nuget :
 
 * SQLite for Windows Runtime : Obvious 
 * Microsoft.Synchronization.ClientServices.Win8 : WinRT Toolkit C# assembly installed by the Nuget package 
-* SQLitePCL wrapper from MSOpenTech to access SQLite from a C# application 
+* SQLitePCL.pretty - A wrapper to access SQLite from a C# application 
 * Microsoft Visual C++ Runtime Package : Required by SQLite 
 
 # Windows Phone 8
